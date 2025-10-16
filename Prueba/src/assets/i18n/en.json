@@ -1,0 +1,17 @@
+{
+  "TITLE": "Portal - Technical Test",
+  "LOGIN": "Login",
+  "USERNAME": "Username or email",
+  "PASSWORD": "Password",
+  "ENTRAR": "Sign in",
+  "LOGOUT": "Logout",
+  "NEW": "New",
+  "DETAIL": "Detail",
+  "SAVE": "Save",
+  "BACK": "Back",
+  "NAME": "Name",
+  "EMAIL": "Email",
+  "PHONE": "Phone",
+  "HIGHLIGHT": "Highlight",
+  "REMOVE_HIGHLIGHT": "Remove highlight"
+}
